@@ -21,7 +21,7 @@ namespace myapi.Controllers
         [HttpGet("{word}")]
         public string ReverseItService (string word)
         {
-            return _service Reverse{word}; 
+            return _service.Reverse(word); 
         }
         
     }

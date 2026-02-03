@@ -8,10 +8,10 @@ namespace myapi.Services;
 
 public class ReverseItService
 {
-    public string Reverse(string word)
-    {
-        char[] letters = word.ToCharArray();
-        Array.Reverse(letters);
-        return new string(letters);
-    }
+   
+        public string Reverse(string word)
+        {
+            return new string(word.Reverse().ToArray());
+        }
+    
 }
